@@ -216,6 +216,8 @@ def main():
 if __name__ == '__main__':
     try:
         import PIL
+import utils.transport
+import utils.session
     except ImportError:
         print("Error: Pillow library not found!")
         print("Install it with: pip install Pillow")
