@@ -35,5 +35,4 @@ frontend/.snap/
 tmp/
 r.json
 s.html
-.env
-.env.*
+config.bat
